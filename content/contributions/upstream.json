@@ -1,5 +1,13 @@
 [
   {
+    "id": "systemd-systemd",
+    "key": "systemd/systemd",
+    "label": "systemd/systemd",
+    "href": "https://github.com/systemd/systemd/pulls?q=is%3Apr+is%3Amerged+author%3Agaato",
+    "lastDate": "2026-11-24",
+    "origin": "github"
+  },
+  {
     "id": "moonbitlang-core",
     "key": "moonbitlang/core",
     "label": "moonbitlang/core",
