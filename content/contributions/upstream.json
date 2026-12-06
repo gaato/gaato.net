@@ -1,5 +1,13 @@
 [
   {
+    "id": "opensuse-connect2",
+    "key": "openSUSE/connect2",
+    "label": "openSUSE/connect2",
+    "href": "https://github.com/openSUSE/connect2/pulls?q=is%3Apr+is%3Amerged+author%3Agaato",
+    "lastDate": "2026-12-04",
+    "origin": "github"
+  },
+  {
     "id": "systemd-systemd",
     "key": "systemd/systemd",
     "label": "systemd/systemd",
